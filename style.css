@@ -1,0 +1,81 @@
+:root{--text:#392b2a;--text2:#594644;--text3:#705955;--gold:#984d3f;--teal:#285d4c;--coral:#8c414f;--slate:#614c7e;--cream:#392b2a;--surface3:#decec3;--edge:#decec3;--paper:#fffaf4}
+.stApp{background:#f4eee7;color:var(--text)}
+[data-testid="stSidebar"]{background:#ebdfd4;border-right:1px solid var(--edge)}
+[data-testid="stSidebarUserContent"]{padding-top:0}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.56rem}
+.stMainBlockContainer{padding:3.8rem 3.2rem 3rem;max-width:1500px}
+.sb-logo{font:italic 1.75rem Georgia,serif;color:var(--gold)}
+.sb-tag,.sb-section,.income-label,.kpi-label,.hero-eyebrow,.stat-lbl{font:bold .68rem/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:var(--text2)}
+.sb-tag{font-weight:500;margin:.25rem 0 .6rem}
+.sb-section{padding-top:.65rem;border-top:1px solid #ceb8aa;color:#824636;margin-top:.5rem}
+.hero{padding:.65rem 0 .1rem}
+.hero-eyebrow{color:var(--gold);letter-spacing:.18em}
+.hero-title{font:normal clamp(2.5rem,4.6vw,5rem)/1.1 Georgia,serif;letter-spacing:-.055em;margin:.4rem 0}
+.hero-title em{color:var(--gold)}
+.hero-desc{font-size:.89rem;line-height:1.65;color:#624e49}
+.income-box,.kpi-card,.rank-card,.milestone,.rm-card,.alert,.stat-row{padding:1.1rem 1.25rem;border-radius:18px;background:var(--paper);border:1px solid #6c413013}
+.income-box{background:radial-gradient(circle at 100% 0%,#dba99a 0 17%,transparent 17.4% 23%,#e8bbab 23.3% 30%,transparent 30.4%),#f0cebf;padding:1.35rem 1.55rem}
+.income-value{font:normal 2.65rem Georgia,serif;margin-top:.35rem}
+.income-sub,.kpi-delta{font-size:.79rem;color:#553f3a}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:.4rem 0}
+.kpi-card.gold{background:#f3dfbe}.kpi-card.teal{background:#d3e2d7}.kpi-card.coral{background:#efd0ce}.kpi-card.slate{background:#e0d8ee}
+.kpi-value,.stat-val{font:normal clamp(1.35rem,2.25vw,2.45rem) Georgia,serif;margin:.45rem 0;letter-spacing:-.025em}
+.kpi-icon{display:none}
+.sh{font:1.42rem Georgia,serif;letter-spacing:-.025em;margin:.5rem 0 0}
+.stat-row,.milestone,.rank-card,.bar-row,.rm-item{display:flex;justify-content:space-between;align-items:center;gap:.7rem}
+.stat-item{flex:1;text-align:center}.stat-val{font-size:1.5rem}
+[data-testid="stPlotlyChart"]{border-radius:18px;background:var(--paper);border:1px solid #e7d9cc;overflow:hidden}
+[data-testid="stTabs"] [role="tablist"]{gap:1.35rem;overflow-x:auto}
+[data-testid="stTabs"] [role="tab"] p{font:500 .94rem system-ui;white-space:nowrap}
+[data-testid="stTabs"] [aria-selected="true"] p{color:var(--gold);font-weight:700}
+.gig-table{width:100%;background:var(--paper);font-size:.87rem}
+.gig-table td,.gig-table th{border:0!important;border-bottom:1px solid var(--edge)!important;padding:.85rem!important}
+.bar-bg{background:#e1d4c9;border-radius:10px;overflow:hidden;margin-top:.35rem}.bar-fill{height:6px;border-radius:10px}
+.bar-row,.bar-label{font-size:.83rem}
+.rank-card,.milestone{padding:.76rem 1rem;border-radius:14px}
+.selected{background:#f1d6c8;border-color:#c48870}
+.rm-circle{background:#e9c2ae;color:#683f31;border-radius:50%;width:40px;line-height:40px;text-align:center}
+.rm-card{flex:1}.badge{padding:.3rem .54rem;border-radius:8px;font-size:.73rem;background:#f1daba;color:#4d3735}
+.b-slate{background:#dfd7eb}.b-teal,.a-ok{background:#d3e2d7}.b-coral,.a-bad{background:#f1ceca}
+@media(max-width:1160px){.stMainBlockContainer{padding:3.8rem 1rem 2rem}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.gig-table{display:block;overflow-x:auto}.kpi-card{padding:.78rem}.kpi-label{font-size:.58rem}.kpi-delta{font-size:.7rem}.stat-row{flex-wrap:wrap}.rm-node{display:none}.stat-lbl{font-size:.54rem}}
+
+/* Keep the serif wordmark; use one sans family for controls, charts and figures. */
+:root{--ui:"Segoe UI",Arial,sans-serif;--display:Georgia,"Times New Roman",serif}
+.stApp,[data-testid="stSidebar"],.stApp p,.stApp input,.stApp button,.stApp [data-baseweb=select]{font-family:var(--ui);font-variant-numeric:tabular-nums}
+.stMainBlockContainer{padding:3.85rem clamp(1.5rem,3vw,3.4rem) 3rem}
+.sb-logo{font:italic 1.9rem/1.15 var(--display);letter-spacing:-.035em}
+.sb-section,.sb-tag,.hero-eyebrow,.income-label{font:600 .74rem/1.4 var(--ui);letter-spacing:.105em}
+.sb-section{margin-top:.65rem;padding-top:.9rem}
+.sb-tag{font-weight:400;letter-spacing:.06em}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:.85rem}
+[data-testid=stSidebar] [data-testid=stWidgetLabel] p{font:500 .91rem/1.4 var(--ui)}
+.hero{padding:0}
+.hero-title{font:normal clamp(2.2rem,4.15vw,4.6rem)/1.1 var(--display);letter-spacing:-.045em;margin:.4rem 0 .6rem}
+.hero-desc{font:400 .94rem/1.55 var(--ui);color:#57423d}
+.income-box{padding:1.25rem 1.5rem}
+.income-label{max-width:82%}
+.income-value,.stat-val,.kpi-value{font:600 clamp(1.35rem,2.05vw,2rem)/1.18 var(--ui);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.035em}
+.income-value{font-size:clamp(1.9rem,2.5vw,2.65rem);margin:.4rem 0}
+.kpi-value small{font:500 .54em var(--ui);letter-spacing:0}
+.kpi-delta,.income-sub{font:400 .865rem/1.4 var(--ui)}
+.kpi-label,.stat-lbl{font:500 .91rem/1.35 var(--ui);text-transform:none;letter-spacing:0}
+.kpi-card{display:flex;flex-direction:column;justify-content:center;padding:1.15rem clamp(.9rem,1.35vw,1.4rem)}
+.kpi-grid{margin:.45rem 0 0}
+.kpi-grid .kpi-card .kpi-value{margin:.48rem 0 .38rem}
+.stat-val{font-size:1.33rem;margin:0 0 .24rem}
+.stat-item+.stat-item{border-left:1px solid #e5d7cd}
+.sh{font:normal 1.46rem/1.25 var(--display);margin:.46rem 0 -.25rem}
+.stApp [data-testid=stTabs] [role=tab] p{font:500 .94rem var(--ui);letter-spacing:0}
+.stApp [data-testid=stTabs] [aria-selected=true] p{font-weight:600}
+[data-testid=stTabs] [role=tablist]{gap:clamp(.85rem,1.55vw,1.65rem)}
+.gig-table{font:400 .93rem/1.4 var(--ui);font-variant-numeric:tabular-nums;border-radius:14px;overflow:hidden}
+.gig-table th{background:#ebdfd4;font-weight:600;color:var(--text)}
+.gig-table td:nth-child(2),.gig-table th:nth-child(2){text-align:center}
+.gig-table td:last-child{font-size:1rem!important}
+.bar-row,.bar-label{font-size:.91rem}
+.rank-card,.milestone,.rm-card{font-family:var(--ui);font-variant-numeric:tabular-nums}
+[data-testid=stMetricValue]{font:600 1.6rem/1.3 var(--ui)}
+[data-testid=stMetric]{background:var(--paper);padding:1rem;border-radius:14px}
+@media(max-width:1220px){.stMainBlockContainer{padding:3.6rem 1.3rem 2rem}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-title{font-size:clamp(2rem,3.9vw,3.2rem)}}
+@media(max-width:740px){.stMainBlockContainer{padding:3.8rem .95rem 2rem}.kpi-label,.stat-lbl{font-size:.79rem}.kpi-delta,.income-sub{font-size:.79rem}.kpi-grid{gap:9px}.stat-val{font-size:1.04rem}.stat-row{padding:.8rem .42rem;gap:.25rem}.kpi-card{padding:.85rem .72rem}.kpi-grid .kpi-card{justify-content:flex-start}.kpi-grid .kpi-label{min-height:2.1rem}.gig-table{overflow:auto}.bar-row{flex-wrap:wrap}.sh{font-size:1.27rem}.hero-title{font-size:clamp(2rem,10vw,3.1rem)}}

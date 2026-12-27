@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+indore_student_gigs_2000_rows.csv
+*.pdf
