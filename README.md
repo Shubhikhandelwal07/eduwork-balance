@@ -1,5 +1,10 @@
 # EduWork Balance
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-934F49?style=for-the-badge&logo=streamlit&logoColor=white)](https://eduwork-balance.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-496B61?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-B8735A?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-847195?style=for-the-badge&logo=plotly&logoColor=white)
+
 A weekly planner for students balancing freelance work, study time and a savings target. My original semester project asked how much paid work fits around classes. This version lets you compare two answers: spreading hours across a portfolio or prioritising the income goal.
 
 ![Dashboard with income mix and performance radar](dashboard.png)
